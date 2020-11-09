@@ -40,7 +40,7 @@
   + [Companion Objects](#companion-objects)
 - [XML Guidance](#xml-guidance)
 - [Language](#language)
-- [Android Framework & Dev Tools](#Framework)
+- [Android Framework & Dev Tools](#Tools&Famework)
 
 
 ## Nomenclature
@@ -787,7 +787,7 @@ See kotlin style
 
 
 
-## Framework
+## Tools&Framework
 #### [Use Gradle and its default project structure](#build-system)
 #### [Put passwords and sensitive data in gradle.properties](#gradle-configuration)
 #### [Use the Jackson library to parse JSON data](#libraries)
