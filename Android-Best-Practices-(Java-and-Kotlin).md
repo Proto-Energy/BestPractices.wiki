@@ -431,7 +431,7 @@ val colorName = "red"
 ## Java
 ## Table of Contents
 
-- [Nomenclature](#java nomenclature)
+- [Nomenclature](#java--nomenclature)
   + [Packages](#java packages)
   + [Classes & Interfaces](#java-classes--interfaces)
   + [Methods](#java methods)
