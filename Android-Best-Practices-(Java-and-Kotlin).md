@@ -404,8 +404,18 @@ When accessing a nullable value, use the safe call operator if the value is only
 ```kotlin
 editText?.setText("foo")
 ```
+## Unit Tests
 
+__BAD:__
 
+```kotlin
+assertThat(2+2, 4)
+```
+__GOOD:__
+
+```kotlin
+assertThat(2+2, `is`(4))
+```
 
 ## XML Guidance
 
