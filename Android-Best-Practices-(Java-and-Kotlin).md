@@ -405,6 +405,25 @@ When accessing a nullable value, use the safe call operator if the value is only
 editText?.setText("foo")
 ```
 ## Unit Tests
+#### Naming Test Methods
+__BAD:__
+
+```kotlin
+   @Test
+    fun addNewTask_setsNewTaskEvent(){
+        
+    }
+```
+__GOOD:__
+
+```kotlin
+    @Test
+    fun `Add New Task Sets New Task Event`  (){
+        
+    }
+```
+
+#### Making Assertions
 
 __BAD:__
 
